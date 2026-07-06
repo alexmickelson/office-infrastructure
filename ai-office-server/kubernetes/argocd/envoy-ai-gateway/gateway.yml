@@ -42,7 +42,7 @@ spec:
   source:
     repoURL: registry-1.docker.io/envoyproxy
     chart: ai-gateway-crds-helm
-    targetRevision: 0.7.0
+    targetRevision: 1.0.0
     helm:
       releaseName: aieg-crd
   destination:
