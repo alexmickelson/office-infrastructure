@@ -34,7 +34,7 @@ patches:
           spec:
             containers:
               - name: pantheon
-                image: ghcr.io/alexmickelson/pantheon-gateway:33.55
+                image: ghcr.io/alexmickelson/pantheon-gateway:33.58@sha256:c77d0c4fd0040208581cf31dda596e31ba2a1634979b93e25dcb7c2c152b0dd0
   - patch: |-
       apiVersion: gateway.networking.k8s.io/v1
       kind: HTTPRoute
