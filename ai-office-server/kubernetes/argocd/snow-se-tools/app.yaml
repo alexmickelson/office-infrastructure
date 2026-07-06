@@ -78,6 +78,16 @@ spec:
                 secretKeyRef:
                   name: snow-se-tools-secret
                   key: SECRET_KEY_BASE
+            - name: DISCORD_GUILD_ID
+              valueFrom:
+                secretKeyRef:
+                  name: snow-se-tools-secret
+                  key: DISCORD_GUILD_ID
+            - name: DISCORD_BOT_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: snow-se-tools-secret
+                  key: DISCORD_BOT_TOKEN
           readinessProbe:
             httpGet:
               path: /health
