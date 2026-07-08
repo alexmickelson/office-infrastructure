@@ -33,7 +33,7 @@ spec:
     spec:
       containers:
         - name: webapp
-          image: ghcr.io/alexmickelson/snow-se-tools:1.160@sha256:c36d932fd054ad643aedafc9b562b980b6f6a7b099f0795e2261aab4006504bd
+          image: ghcr.io/alexmickelson/snow-se-tools:1.179@sha256:184067774d0c67d5c04c256dfbacc1f3042c828ad74533690bff208346d07f98
           ports:
             - containerPort: 4000
           env:
